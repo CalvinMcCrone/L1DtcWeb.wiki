@@ -8,7 +8,7 @@
 7.put in a function so that the higher there level the harder it is
 8.put in function so they can choose their difficulty 
 9.then i will put in the enemy's using colorRect and start them moving across the screen
-10.Next ill put in a function so that when the player touches the enemy's the player dies
+10.Next ill put in a function so that when the player touches the enemy's the player loses a life
 11.then i will make the enemy's an image
 
  
