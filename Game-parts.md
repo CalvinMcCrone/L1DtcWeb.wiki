@@ -1,4 +1,5 @@
-# I will start by setting up the main loop function 
+To make the game
+* I will start by setting up the main loop function 
 * . Then i will put in the canvas using colorRect 
 * .then make the canvas have a road background
 * .I will then put in the player using colorRect and make it move in all four directions
