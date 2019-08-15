@@ -1,4 +1,4 @@
-To make the game
+# ## ### To make the game
 * I will start by setting up the main loop function 
 * . Then i will put in the canvas using colorRect 
 * .then make the canvas have a road background
