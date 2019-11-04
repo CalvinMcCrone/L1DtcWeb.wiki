@@ -8,7 +8,7 @@
 * .When the player reaches the end there will be a level system so they get one point or level
 * .put in a function so that the higher there level the harder it is
 * .put in function so they can choose their difficulty 
-* .then i will put in the enemy's using colorRect and start them moving across the screen
+* .then i will put in the enemy's using colorRect and start them moving across the screen using an array
 * .create a variable so the player gets three lives
 * .Next ill put in a function so that when the player touches the enemy's the player loses a life
 * .then i will make the enemy's an image
