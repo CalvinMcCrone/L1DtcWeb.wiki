@@ -12,7 +12,7 @@ Variables
 
 Array  
 
-Enemies (old muliple objects for enemy info) 
+enemyXpos, enemyYpos, ENEMY_SIZE, enemyXspeed, enemies, totalenemies, enemycount 
 
  
 
@@ -33,52 +33,32 @@ Functions
 
 Mainloop // runs 60times per second basic runs game 
 
-//if gameRun == true then run all functions inside it 
+gamestop == false then run all functions inside it else display endgame score and username 
 
- 
 
-// if gameRun is false then display endgame score and username 
 
  
 
 playerMove 
 
-// if keypressed == true (eg left_key) 
+if upKeyPressed == true & oneClick == true then playerYpos -= playerspeed and oneClick = false
+if downKeyPressed == true & oneClick == true then playerYpos += playerspeed and oneClick = false           
+if rightKeyPressed == true & oneClick == true then playerXpos += playerspeed and oneClick = false;
+if leftKeyPressed == true & oneClick == true then playerXpos -= playerspeed and oneClick = false;
 
-Then change playerXpos by playerXspeed 
 
-// same applies for vertrical movement by playerYpos and player Yspeed changes needed 
-
- 
-
-makeEnemy 
-
-// get all enemy variables 
-
-// create enemy object that holds variables 
-
-// push enemy object into enemies array 
 
  
 
-drawEnemies 
-
-//forEach loop through enemies array and draw using colorRect function 
-
- 
-
-moveEnemies  
-
-//forEach loop through enemies array moving changing x and y pos 
-
-// if enemy is out of bottom edge of canvas then move back to top and move down the screen again  
-
-// if touching player then set gamerun to false 
 
  
 
  
 
-colorRect 
 
-// draws rectangle gets x,y,w,h, color  
+
+ 
+
+ 
+
+  
